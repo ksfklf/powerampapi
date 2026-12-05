@@ -764,6 +764,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<item name="VisPanelLoadableBehavior">@style/vis_panel_loadable_beahvior</item>
 		<item name="CcButton_MainUI_vis_marginTop">@dimen/CcButton_MainUI_vis_marginTop</item>
 		<item name="CcButton_MainUIButton_vis_marginTop">@dimen/CcButton_MainUIButton_vis_marginTop</item>
+		<item name="TopPeqEqLayout_vis_marginTop">@dimen/TopPeqEqLayoutBase_scenes_vis_marginTop</item>
 		<item name="VisPanelShim">@style/VisPanelShim</item>
 		<item name="VisPanelFrame">@style/VisPanelFrame</item>
 		<item name="VisCloseButton">@style/VisCloseButton</item>

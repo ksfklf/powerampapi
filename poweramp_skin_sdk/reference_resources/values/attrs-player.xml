@@ -61,6 +61,14 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 	<attr name="ListHeaderButton_scene_header_marginBottom" format="dimension"/>
 	<attr name="ListMenu_scene_header_marginBottom" format="dimension"/>
 	<attr name="ItemBackDecorTitle_scene_header_back_decor_marginLeft" format="dimension"/>
+	<!-- The header meta position. Overridden where the header labels have no backgrounds, so the meta icon, not the
+	     meta view, lines up with the title and line2 text -->
+	<attr name="ItemTrackMeta_scene_header_marginLeft" format="dimension"/>
+	<attr name="ItemTrackMeta_scene_header_marginBottom" format="dimension"/>
+	<attr name="ItemTrackMeta_scene_header_alignToContent">
+		<enum name="none" value="0"/>
+		<enum name="horizontal" value="0x10000"/>
+	</attr>
 
 	<!-- OptionRoundedScreenCorners -->
 	<attr name="OptionRoundedScreenCorners_corners_header" format="dimension"/>
@@ -287,6 +295,10 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 	<attr name="TopListScrollerView_marginTop" format="dimension"/>
 	<attr name="TopListScrollerView_marginBottom" format="dimension"/>
 	<attr name="TopListScrollerView_azTextScale" format="float"/>
+	<!-- Extra invisible touch area to the left of the A-Z letters (ListScrollerView azExtraTouchLeft) -->
+	<attr name="TopListScrollerView_azExtraTouchLeft" format="dimension"/>
+	<!-- Minus azExtraTouchLeft, so the views attached to the scroller's left side stay in place -->
+	<attr name="TopListScrollerView_marginLeft" format="dimension"/>
 
 
 			

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- The primary text color, or the theme's disabled icon color for a disabled view. Unlike ?android:textColorPrimary,
+     this also dims on Android 16+, where the DeviceDefault text colors are plain colors without a disabled state -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+	<item android:state_enabled="false" android:color="?colorIconDisabled" />
+	<item android:color="?android:textColorPrimary" />
+</selector>

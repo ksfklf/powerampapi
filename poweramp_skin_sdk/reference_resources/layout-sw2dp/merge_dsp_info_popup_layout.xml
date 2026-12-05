@@ -102,7 +102,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 	/>
 
 	<!-- Renders 4 TextViews with style attr=PopupDSPInfoScoreText1/2, PopupDSPInfoScoreLabel1/2 -->
-	<!-- NOTE: hidden for Peq, but may be temporarily set to visible due to PopupContent_scene_button_menu -->
+	<!-- NOTE: hidden for Peq: DSPScoreLayout stays gone there, whatever visibility PopupContent_scene_button_menu sets -->
 	<com.maxmpz.widget.player.DSPScoreLayout android:id="@+id/dsp_info_score_layout"
 		style="?PopupDSPInfoScoreLayout"
 	>

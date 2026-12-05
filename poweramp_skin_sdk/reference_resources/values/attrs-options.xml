@@ -83,6 +83,9 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<!-- Applied (over main theme style) when we want the extended AZ scroll including the local alphabet -->
 		<attr name="OptionLocalizedAZScroll" format="reference"/>
 
+		<!-- Applied (over main theme style) when we want the wider A-Z scroll touch area to the left of the letters -->
+		<attr name="OptionAZIncreasedSensitivity" format="reference"/>
+
 		<!-- Applied (over main theme style) for screens with rounded corners - only on Android 12+ where appropriate API exists -->
 		<attr name="OptionRoundedScreenCorners" format="reference"/>
 

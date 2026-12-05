@@ -43,10 +43,15 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 	<item type="id" name="cmd_peq_close"/><!-- arg1 => boolean, true => disable audio engine permanently (savedd to prefs)  -->
 	<item type="id" name="cmd_peq_reopen"/><!-- Always re-enables -->
 	<item type="id" name="cmd_peq_vis_latency_changed"/><!-- arg1 => latency ms -->
+	<item type="id" name="cmd_peq_native_dsp_routing"/><!-- The Native DSP usage switches changed -->
 
 	
 	<item type="id" name="state_closed"/><!-- bus_player, boolean/int, also a message -->
 	<item type="id" name="state_global"/><!-- bus_player, boolean/int, also a message -->
+	<!-- bus_player, int NDSP_STATUS_*, obj String detail, also a message with arg1 = status, obj = detail -->
+	<item type="id" name="state_peq_native_dsp_status"/>
+	<!-- bus_player, obj NativeDspReturnInfo or null, also a message with obj = the info -->
+	<item type="id" name="state_peq_native_dsp_return"/>
 
 	<item type="id" name="msg_peq_headset_disconnected"/><!-- arg1 => boolean, isBT -->
 	

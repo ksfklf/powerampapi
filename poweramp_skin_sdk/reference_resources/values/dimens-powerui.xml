@@ -50,7 +50,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 	<dimen name="HeadText_size">17sp</dimen>
 	<dimen name="SubheadText_size">12sp</dimen>
 	<dimen name="Text_size">14sp</dimen>
-	<dimen name="Hint_size">11sp</dimen>
+	<dimen name="Hint_size">12sp</dimen>
 	<dimen name="LargerText_size">16sp</dimen>
 	<dimen name="SmallerSearchEditText_Text_size">17dp</dimen>
 

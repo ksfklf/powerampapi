@@ -64,6 +64,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<item name="OptionEquFRSRounded">@style/OptionEquFRSRounded_Light</item>
 		<item name="OptionNoHeaderButtons">@style/OptionNoHeaderButtons</item>
 		<item name="OptionLocalizedAZScroll">@style/OptionLocalizedAZScroll</item>
+		<item name="OptionAZIncreasedSensitivity">@style/OptionAZIncreasedSensitivity</item>
 		<item name="OptionRoundedScreenCorners">@style/OptionRoundedScreenCorners</item>
 		<item name="OptionAnimLongLabelsInLists">@style/OptionAnimLongLabelsInLists</item>
 
@@ -749,6 +750,9 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<item name="ListHeaderButton_scene_header_marginBottom">7dp</item>
 		<item name="ListMenu_scene_header_marginBottom">5dp</item>
 		<item name="ItemBackDecorTitle_scene_header_back_decor_marginLeft">12dp</item>
+		<item name="ItemTrackMeta_scene_header_marginLeft">12dp</item>
+		<item name="ItemTrackMeta_scene_header_marginBottom">1dp</item>
+		<item name="ItemTrackMeta_scene_header_alignToContent">none</item>
 		<item name="ItemTrack_scene_header_textColor">?android:textColorPrimaryInverse</item>
 		<item name="ItemTrack_scene_header_iconTint">?colorIconInverse</item>
 		<item name="ListHeaderButton_scene_header_drawableTint">?colorIconInverseForced</item>
@@ -809,6 +813,8 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<item name="TopListScrollerView_marginTop">@dimen/TopListScrollerView_marginTop</item><!-- Changed by OptionLocalizedAZScroll or/and land -->
 		<item name="TopListScrollerView_marginBottom">@dimen/TopListScrollerView_marginBottom</item><!-- Changed by OptionLocalizedAZScroll or/and land -->
 		<item name="TopListScrollerView_azTextScale">0.45</item>
+		<item name="TopListScrollerView_azExtraTouchLeft">0dp</item><!-- Changed by OptionAZIncreasedSensitivity -->
+		<item name="TopListScrollerView_marginLeft">0dp</item><!-- Changed by OptionAZIncreasedSensitivity -->
 
 		<item name="VolumePanelPopup">@style/VolumePanelPopup</item>
 		<item name="VolumePanelFrame">@style/VolumePanelFrame</item>

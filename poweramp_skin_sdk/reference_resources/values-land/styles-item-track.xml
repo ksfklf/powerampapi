@@ -28,7 +28,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<item name="layout_attachRight">parent</item>
 		<item name="layout_attachBottom">@+id/menu</item>
 		<item name="android:layout_marginRight">18dp</item>
-		<item name="android:layout_marginBottom">1dp</item>
+		<item name="android:layout_marginBottom">?ItemTrackMeta_scene_header_marginBottom</item>
 	</style>
 
 	<style name="ItemTrackLine2_scene_header" parent="Base_ItemTrackLine2_scene_header">

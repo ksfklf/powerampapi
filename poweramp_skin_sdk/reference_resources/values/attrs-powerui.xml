@@ -923,6 +923,9 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<attr name="azPaddingTop" format="dimension"/><!-- NOTE: is azSize is used (valid not @null/@empty value, > 0), then azPaddingTop/azPaddingBottom are ignored, AZ centered -->
 		<!-- Padding for az scrolling mode -->
 		<attr name="azPaddingBottom" format="dimension"/>
+		<!-- Extra invisible touch area to the left of the az chars, added to the wrap_content width and azPaddingLeft. Pair it
+		     with the negative layout_marginLeft of the same size to keep the views attached to the scroller in place -->
+		<attr name="azExtraTouchLeft" format="dimension"/>
 
 		<!-- Optional size (height) for az scrolling mode. Can be a percentage of available height or direct fixed size -->
 		<attr name="azSize" format="dimension|fraction"/>

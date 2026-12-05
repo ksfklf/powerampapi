@@ -1444,7 +1444,7 @@ NOTE: outlineProvider="@null" causes default outline provider (some shadow), use
 		<item name="layout_attachBottom">@+id/shuffle_button</item>
 		<item name="android:layout_marginLeft">12dp</item>
 		<item name="android:layout_marginRight">12dp</item>
-		<item name="android:layout_marginBottom">1dp</item>
+		<item name="android:layout_marginBottom">?ItemTrackMeta_scene_header_marginBottom</item>
 
 		<item name="scale">?ItemTrackMeta_scene_header_w_meta_base_scale</item><!-- 1,,0.9 -->
 		<item name="layout_compensateScale">?ItemTrackMeta_scene_header_w_meta_base_scale</item>
@@ -1456,6 +1456,8 @@ NOTE: outlineProvider="@null" causes default outline provider (some shadow), use
 	</style>
 	<!-- Overridden in values-sw2dp-land -->
 	<style name="ItemTrackMeta_scene_header_w_meta" parent="ItemTrackMeta_scene_header_w_meta_base">
+		<item name="android:layout_marginLeft">?ItemTrackMeta_scene_header_marginLeft</item>
+		<item name="layout_alignToContent">?ItemTrackMeta_scene_header_alignToContent</item>
 	</style>
 	<!-- NOTE: as ItemTrackMeta_scene_header_w_meta is overridden for land, this style will be derived from land style variant while in landscape -->
 	<style name="ItemTrackMeta_scene_header_w_meta_no_buttons" parent="ItemTrackMeta_scene_header_w_meta">
@@ -1474,7 +1476,7 @@ NOTE: outlineProvider="@null" causes default outline provider (some shadow), use
 		<item name="layout_attachBottom">@+id/shuffle_button</item>
 		<item name="android:layout_marginLeft">12dp</item>
 		<item name="android:layout_marginRight">12dp</item>
-		<item name="android:layout_marginBottom">1dp</item>
+		<item name="android:layout_marginBottom">?ItemTrackMeta_scene_header_marginBottom</item>
 
 		<item name="scale">?ItemTrackMeta_scene_header_scale</item><!-- 1 -->
 		<item name="layout_compensateScale">?ItemTrackMeta_scene_header_scale</item>

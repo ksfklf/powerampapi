@@ -59,8 +59,8 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 	</style>
 
 	<style name="TopPeqEqLayoutBase_scenes_vis" parent="TopPeqEqLayout">
-		<!-- Margin top: 48dp + 8dp. Overridden for land -->
-		<item name="android:layout_marginTop">@dimen/TopPeqEqLayoutBase_scenes_vis_marginTop</item>
+		<!-- Margin top: 48dp + 8dp (TopPeqEqLayoutBase_scenes_vis_marginTop, overridden for land), 0 with OptionHideVisPanel -->
+		<item name="android:layout_marginTop">?TopPeqEqLayout_vis_marginTop</item>
 	</style>
 	<style name="TopPeqEqLayout_scenes_vis" parent="TopPeqEqLayoutBase_scenes_vis">
 	</style>

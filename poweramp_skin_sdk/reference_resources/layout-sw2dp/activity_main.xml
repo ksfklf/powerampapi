@@ -278,7 +278,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 	<!-- list_scroller -->
-	<!-- NOTE: extra padding left for extra touchable area. The padding is not visible -->
+	<!-- NOTE: extra padding left for extra touchable area. The padding is not visible. OptionAZIncreasedSensitivity widens it -->
 	<com.maxmpz.widget.list.ListScrollerView
 		android:id="@+id/list_scroller"
 		style="?TopListScrollerView"

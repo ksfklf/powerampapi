@@ -742,6 +742,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<item name="transformPivotX_percent">100%</item>
 		<item name="android:paddingRight">0dp</item>
 		<item name="android:paddingLeft">14dp</item>
+		<item name="android:layout_marginLeft">?TopListScrollerView_marginLeft</item><!-- Changed by OptionAZIncreasedSensitivity -->
 		<item name="android:layout_marginTop">?TopListScrollerView_marginTop</item><!-- Changed by OptionLocalizedAZScroll -->
 		<item name="android:layout_marginBottom">?TopListScrollerView_marginBottom</item><!-- Changed by OptionLocalizedAZScroll -->
 		<item name="android:layout_width">wrap_content</item>
@@ -755,6 +756,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<item name="azPaddingBottom">0dp</item>
 		<item name="azSeparatorLineColor">?colorAZSeparator</item>
 		<item name="azPaddingLeft">8dp</item>
+		<item name="azExtraTouchLeft">?TopListScrollerView_azExtraTouchLeft</item><!-- Changed by OptionAZIncreasedSensitivity -->
 		<item name="azSize">100%</item>
 		<item name="azTextScale">?TopListScrollerView_azTextScale</item>
 		<item name="azScrollUp">@drawable/scroll_up</item>

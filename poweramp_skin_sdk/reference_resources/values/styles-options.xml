@@ -106,11 +106,12 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<item name="ItemTrackLyrics_scene_aa_visibility">gone</item>
 	</style>
 
-	<!-- The vis panel is never loaded, CC button keeps the playing scene top margin in the vis scenes -->
+	<!-- The vis panel is never loaded, CC button and Peq eq layout keep the playing scene top margin in the vis scenes -->
 	<style name="OptionHideVisPanel">
 		<item name="VisPanelLoadableBehavior">@style/vis_panel_loadable_beahvior_none</item>
 		<item name="CcButton_MainUI_vis_marginTop">@dimen/CcButton_MainUI_marginTop</item>
 		<item name="CcButton_MainUIButton_vis_marginTop">@dimen/CcButton_MainUIButton_marginTop</item>
+		<item name="TopPeqEqLayout_vis_marginTop">0dp</item>
 	</style>
 	
 	<style name="OptionAAKeepAspect">
@@ -169,6 +170,12 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 	<style name="OptionLocalizedAZScroll">
 		<item name="TopListScrollerView_marginTop">@dimen/OptionLocalizedAZScroll_TopListScrollerView_marginTop</item>
 		<item name="TopListScrollerView_azTextScale">0.60</item>
+	</style>
+
+	<!-- Wider A-Z touch area to the left of the letters, visuals unchanged -->
+	<style name="OptionAZIncreasedSensitivity">
+		<item name="TopListScrollerView_azExtraTouchLeft">10dp</item>
+		<item name="TopListScrollerView_marginLeft">-10dp</item><!-- Keeps the views attached to the scroller in place -->
 	</style>
 
 	<!-- This is applied only for screens with rounded corners - only on Android 12+ where appropriate API exists.

@@ -504,6 +504,8 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<attr name="TopEqLayout" format="reference"/>
 		<attr name="TopPeqEqLayout" format="reference"/>
 		<attr name="TopPeqEqLayout_scenes_vis" format="reference"/>
+		<!-- Top margin of the Peq eq layout in the vis scenes, below the top vis panel. Also used in OptionHideVisPanel -->
+		<attr name="TopPeqEqLayout_vis_marginTop" format="dimension"/>
 		<attr name="TopActionModeBar" format="reference"/>
 		<attr name="TopActionModeBarButton" format="reference"/>
 		<attr name="TopSearchLayout" format="reference"/>

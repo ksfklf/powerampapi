@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Line2 and the 1-line title sit on the buttons here, so they move up with the meta -->
+    <style name="BlendedLists_ItemTrackTitle_scene_header_1" parent="Base_BlendedLists_ItemTrackTitle_scene_header_1">
+        <item name="android:layout_marginBottom">?ItemTrackMeta_scene_header_marginBottom</item>
+    </style>
+    <style name="BlendedLists_ItemTrackLine2_scene_header" parent="Base_BlendedLists_ItemTrackLine2_scene_header">
+        <item name="android:layout_marginBottom">?ItemTrackMeta_scene_header_marginBottom</item>
+    </style>
+</resources>

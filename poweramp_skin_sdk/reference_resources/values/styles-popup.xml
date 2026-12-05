@@ -64,6 +64,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 	</style>
 
 	<!-- NOTE: text styles are taken from theme -->
+	<!-- NOTE: Peq replaces this style in src/peq/res/values/styles-popup-peq.xml, keep the items in sync -->
 	<style name="PopupDSPInfoText" parent="PopupInfoText">
 		<item name="android:layout_marginLeft">38dp</item>
 		<item name="android:layout_marginTop">6dp</item>
